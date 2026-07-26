@@ -1,0 +1,21 @@
+{
+  "i7050": {
+    "address": 1,
+    "enabled": true
+  },
+
+  "i7041": {
+    "address": 2,
+    "enabled": true
+  },
+
+  "i7017f_1": {
+    "address": 3,
+    "enabled": true
+  },
+
+  "i7017f_2": {
+    "address": 4,
+    "enabled": true
+  }
+}

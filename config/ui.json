@@ -1,0 +1,16 @@
+{
+    "serial": {
+        "default_baudrate": 38400,
+        "auto_connect_last_port": true,
+        "auto_reconnect": true,
+        "reconnect_interval_sec": 3
+    },
+
+    "polling": {
+        "interval_ms": 500
+    },
+
+    "logging": {
+        "max_rows": 5000
+    }
+}
